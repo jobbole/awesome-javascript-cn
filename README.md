@@ -100,6 +100,7 @@
 * [jspm](https://github.com/jspm/jspm-cli)：流畅的浏览器包管理器。
 * [Ender](https://github.com/ender-js/Ender)：没有库文件的程序库。
 * [volo](https://github.com/volojs/volo)：以项目模板、添加依赖项与自动化生成的方式创建前端项目。
+* [nodejs-release-schedule-security-mcp](https://www.mcpstamp.com/free-servers/nodejs-release-schedule-security-mcp/) - Open MCP server for checking Node.js LTS schedules, end-of-life dates, and security releases. ([GitHub](https://github.com/theluckystrike/nodejs-release-schedule-security-mcp))
 * [Duo](https://github.com/duojs/duo)：融合了 Component、Browserify 和 Go 的最佳思想，快速无痛开发组织前端代码的下一代包管理器。
 * [yarn](https://yarnpkg.com/lang/en/)：高效、稳定、安全的依赖管理器。
 * [pnpm](https://pnpm.js.org/)：效率高、磁盘利用率高的包管理器
